@@ -1,0 +1,5 @@
+allow kernel vendor_firmware_file:dir search;
+allow kernel vendor_firmware_file:file { open read };
+dontaudit kernel self:capability dac_override;
+dontaudit kernel self:capability dac_read_search;
+dontaudit kernel self:capability kill;
