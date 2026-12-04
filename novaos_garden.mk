@@ -29,3 +29,8 @@ PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=google/blossom/blossom:17/CP2A.260105.004.E1/14587043:user/release-keys
+
+# MindTheGapps Entegrasyonu
+WITH_GMS := true
+TARGET_GAPPS_ARCH := arm64
+$(call inherit-product-if-exists, vendor/gapps/arm64/arm64-vendor.mk)
