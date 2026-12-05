@@ -34,3 +34,18 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 WITH_GMS := true
 TARGET_GAPPS_ARCH := arm64
 $(call inherit-product-if-exists, vendor/gapps/arm64/arm64-vendor.mk)
+# NovaOS System Properties
+PRODUCT_SYSTEM_PROPERTIES += \
+    ro.novaos.brand=NovaOS Technologies \
+    ro.novaos.version=1.0 \
+    ro.novaos.base=LineageOS-21.0 \
+    ro.novaos.codename=Garden \
+    ro.build.display.id=NovaOS 1.0 (LineageOS 21.0)
+
+# NovaOS & Apps7 Prebuilts
+PRODUCT_COPY_FILES += \
+    device/xiaomi/garden/novaos/etc/novaos/catalog.json:$(TARGET_COPY_OUT_SYSTEM)/etc/novaos/catalog.json \
+    device/xiaomi/garden/novaos/etc/novaos/repo.conf:$(TARGET_COPY_OUT_SYSTEM)/etc/novaos/repo.conf \
+    device/xiaomi/garden/novaos/etc/novaos/droidler.html:$(TARGET_COPY_OUT_SYSTEM)/etc/novaos/droidler.html \
+    device/xiaomi/garden/novaos/etc/permissions/privapp-permissions-apps7.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-apps7.xml \
+    device/xiaomi/garden/novaos/priv-app/Apps7/Apps7.apk:$(TARGET_COPY_OUT_SYSTEM)/priv-app/Apps7/Apps7.apk
