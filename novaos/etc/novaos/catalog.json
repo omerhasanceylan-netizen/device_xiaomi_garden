@@ -1,0 +1,9 @@
+{
+  "store": "Apps7",
+  "brand": "NovaOS Technologies",
+  "os": "NovaOS",
+  "version": "1.0",
+  "base": "LineageOS-21.0",
+  "device": "garden",
+  "apps": []
+}
